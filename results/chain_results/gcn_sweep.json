@@ -1,0 +1,27 @@
+{
+  "2": {
+    "train_acc": 1.0,
+    "test_acc": 0,
+    "epoch": 2000
+  },
+  "3": {
+    "train_acc": 1.0,
+    "test_acc": 0,
+    "epoch": 3000
+  },
+  "4": {
+    "train_acc": 0.99997,
+    "test_acc": 0,
+    "epoch": 3000
+  },
+  "5": {
+    "train_acc": 1.0,
+    "test_acc": 0,
+    "epoch": 3000
+  },
+  "6": {
+    "train_acc": 1.0,
+    "test_acc": 0,
+    "epoch": 2800
+  }
+}

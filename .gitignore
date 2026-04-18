@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Database
+results.db
+results.db-wal
+results.db-shm
+
+
+# Claude
+.claude/
+CLAUDE.MD
+CLAUDE.md
+.DS_Store
